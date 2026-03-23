@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>What Was I Not Allowed to Feel?</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<main class="page-wrap">
+
+<section class="slider-card">
+
+  <div class="slider-top">
+    <p class="eyebrow">Inner Child Work</p>
+    <h1>What Was I Not Allowed to Feel?</h1>
+
+    <p class="tool-intro">
+      Many of us learned that certain emotions were not safe to express.
+      This tool is here to help you gently notice what feelings may have been
+      pushed aside, why that happened, and how it may still be shaping you now.
+    </p>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <p id="progressText">Step 1 of 6</p>
+  </div>
+
+  <div class="slides">
+
+    <!-- Step 1 -->
+    <section class="slide active">
+      <h2>Step 1</h2>
+      <p class="slide-text">
+        Think about your childhood. What emotions didn’t feel safe to express?
+      </p>
+
+      <textarea id="emotionInput"
+        placeholder="Maybe anger, sadness, fear, excitement, neediness, or sensitivity..."
+      ></textarea>
+    </section>
+
+    <!-- Step 2 -->
+    <section class="slide">
+      <h2>Step 2</h2>
+      <p class="slide-text">
+        What happened when you did express those emotions?
+      </p>
+
+      <textarea id="responseInput"
+        placeholder="Were you ignored, criticized, dismissed, punished, or misunderstood?"
+      ></textarea>
+    </section>
+
+    <!-- Step 3 -->
+    <section class="slide">
+      <h2>Step 3</h2>
+      <p class="slide-text">
+        How did you learn to respond instead?
+      </p>
+
+      <textarea id="adaptInput"
+        placeholder="Did you shut down, stay quiet, people-please, distract yourself, or stay calm?"
+      ></textarea>
+    </section>
+
+    <!-- Step 4 -->
+    <section class="slide">
+      <h2>Step 4</h2>
+      <p class="slide-text">
+        How does this show up in your life now?
+      </p>
+
+      <textarea id="presentInput"
+        placeholder="In relationships, work, communication, or how you handle emotions..."
+      ></textarea>
+    </section>
+
+    <!-- Step 5 -->
+    <section class="slide">
+      <h2>Step 5</h2>
+      <p class="slide-text">
+        What emotion might you need to reconnect with?
+      </p>
+
+      <textarea id="reconnectInput"
+        placeholder="What part of your emotional experience deserves space now?"
+      ></textarea>
+    </section>
+
+    <!-- Step 6 SUMMARY -->
+    <section class="slide">
+      <h2>Your Reflection</h2>
+
+      <div class="summary-card">
+        <p id="summary1"></p>
+        <p id="summary2"></p>
+        <p id="summary3"></p>
+        <p id="summary4"></p>
+        <p id="summary5"></p>
+      </div>
+
+      <div class="summary-actions">
+        <button id="printBtn" class="nav-btn secondary">Print</button>
+        <button id="downloadBtn" class="nav-btn primary">Download</button>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="slider-actions">
+    <button id="prevBtn" class="nav-btn secondary">Back</button>
+    <button id="nextBtn" class="nav-btn primary">Next</button>
+  </div>
+
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
